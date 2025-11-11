@@ -1,1 +1,29 @@
-<p>game-page works!</p>
+<div class="container">
+  <div class="main-content">
+
+    <!-- Imagen principal -->
+    <img src="assets/images/portada.jpg" alt="Portada del juego" class="hero-image">
+
+    <!-- Título del videojuego -->
+    <h1 class="game-title">Mi Videojuego</h1>
+
+    <!-- Trailer del juego -->
+    <video class="trailer" controls>
+      <source src="assets/video/trailer.mp4" type="video/mp4">
+    </video>
+
+  </div>
+
+  <!-- Menú lateral -->
+  <div class="sidebar" [class.active]="menuOpen">
+    <button class="menu-btn" (click)="toggleMenu()">☰ Menu</button>
+
+    <ul class="menu-items">
+      <li>Inicio</li>
+      <li>Historia</li>
+      <li>Personajes</li>
+      <li>Descargar</li>
+      <li>Contacto</li>
+    </ul>
+  </div>
+</div>
